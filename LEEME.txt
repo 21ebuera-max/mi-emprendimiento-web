@@ -1,0 +1,19 @@
+PAGINA WEB - E.E.S.T. N.º 5 «GALILEO GALILEI»
+
+ARCHIVOS DEL PROYECTO
+- index.html: estructura y contenido de la página.
+- styles.css: diseño, colores, tamaños y adaptación a celulares.
+- script.js: funcionamiento del menú de navegación.
+- LEEME.txt: estas indicaciones.
+
+CÓMO ABRIR LA PÁGINA
+1. Extraé la carpeta ZIP.
+2. Abrí la carpeta galileo_web_con_imagenes.
+3. Hacé doble clic en index.html para abrirla en el navegador.
+
+IMPORTANTE
+Las imágenes y algunas tipografías se cargan desde Internet.
+Para verlas correctamente, necesitás conexión.
+
+Los archivos están separados por secciones, con sangría e indentación
+para que el código sea más fácil de leer y modificar.
